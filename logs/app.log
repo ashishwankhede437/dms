@@ -1,0 +1,136 @@
+2026-01-14 22:21:54,383 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:28:53,079 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:30:29,110 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:32:18,820 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:32:18,820 | WARNING | app_logger | Login failed: User not found
+2026-01-14 22:33:32,357 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:34:10,431 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:35:10,127 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:35:37,899 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:35:37,969 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 22:38:23,914 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:38:23,980 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 22:41:46,856 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:41:46,933 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 22:51:07,480 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:51:07,546 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 22:52:09,751 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:52:09,815 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 22:55:23,464 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 22:55:23,530 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 23:01:24,328 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 23:01:24,409 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 23:02:16,383 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 23:02:16,451 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 23:05:09,555 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 23:05:09,618 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 23:05:11,104 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 23:05:11,184 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 23:21:29,616 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 23:21:29,680 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 23:27:50,108 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 23:27:50,174 | INFO | app_logger | Login successful for user: akshay
+2026-01-14 23:28:05,026 | INFO | app_logger | Login attempt for user: akshay
+2026-01-14 23:28:05,092 | INFO | app_logger | Login successful for user: akshay
+2026-01-15 00:00:48,556 | INFO | app_logger | req_id=- | user_id=- | Login attempt for user: akshay
+2026-01-15 00:00:48,619 | INFO | app_logger | req_id=- | user_id=- | Login successful for user: akshay
+2026-01-15 00:02:56,603 | INFO | app_logger | req_id=- | user_id=- | Listing of all users
+2026-01-15 00:05:48,371 | INFO | app_logger | req_id=- | user_id=- | Listing of all users
+2026-01-15 00:08:47,491 | INFO | app_logger | req_id=e74d760b-a32b-43b0-b1f2-db9ca144b37f | user_id=- | Listing of all users
+2026-01-15 00:18:59,858 | INFO | app_logger | req_id=c7403202-4b45-4310-b90a-299487b4353d | user_id=- | Listing of all users
+2026-01-15 00:20:13,413 | INFO | app_logger | req_id=9e263742-2d9e-41c3-b8eb-9803c20641dd | user_id=- | Listing of all users
+2026-01-15 00:21:46,704 | INFO | app_logger | req_id=edf41563-dc30-42f6-9040-de0219f3f5b9 | user_id=- | Listing of all users
+2026-01-15 00:22:06,212 | INFO | app_logger | req_id=c20f2283-52a6-4fcc-9c22-bc1bf9181e4b | user_id=- | Listing of all users
+2026-01-15 00:23:51,078 | INFO | app_logger | req_id=59cc691d-70ac-4781-94a2-4a4a383d9537 | user_id=1 | Creating new users
+2026-01-15 00:26:07,756 | INFO | app_logger | req_id=1eb677d3-4627-461d-a8c5-f8626e7d58b1 | user_id=1 | Creating new users
+2026-01-15 00:26:07,878 | ERROR | app_logger | req_id=1eb677d3-4627-461d-a8c5-f8626e7d58b1 | user_id=1 | User with email stringst@gmail.com already exists
+2026-01-15 00:30:27,401 | INFO | app_logger | req_id=afe413a6-a700-4787-ba19-98763b67831e | user_id=1 | Creating new users
+2026-01-15 00:30:27,470 | ERROR | app_logger | req_id=afe413a6-a700-4787-ba19-98763b67831e | user_id=1 | User with email stringst@gmail.com already exists
+2026-01-15 00:30:40,364 | INFO | app_logger | req_id=afbe7c40-58db-4bd6-acf0-6858c453a48e | user_id=1 | Creating new users
+2026-01-15 00:52:18,271 | INFO | app_logger | req_id=82fdd3a4-e349-403a-a7c7-c0326b703812 | user_id=- | Login attempt for user: akshay
+2026-01-15 00:52:18,338 | INFO | app_logger | req_id=82fdd3a4-e349-403a-a7c7-c0326b703812 | user_id=- | Login successful for user: akshay
+2026-01-15 00:53:47,527 | INFO | app_logger | req_id=a151e1e0-0f54-4ec2-ab28-9c807f531616 | user_id=- | Login attempt for user: akshay
+2026-01-15 00:53:47,595 | INFO | app_logger | req_id=a151e1e0-0f54-4ec2-ab28-9c807f531616 | user_id=- | Login successful for user: akshay
+2026-01-15 01:04:43,287 | INFO | app_logger | req_id=3bfdf066-2713-43bb-850e-85c934033b03 | user_id=- | Login attempt for user: akshay
+2026-01-15 01:04:43,353 | INFO | app_logger | req_id=3bfdf066-2713-43bb-850e-85c934033b03 | user_id=- | Login successful for user: akshay
+2026-01-15 01:04:47,367 | INFO | app_logger | req_id=4f0634a4-9600-4eaa-aead-7d2b36ecb59f | user_id=1 | Creating new users
+2026-01-15 01:04:50,340 | INFO | app_logger | req_id=967a33fd-16a8-4211-84a5-fc77ba56dc06 | user_id=1 | Creating new users
+2026-01-15 01:04:50,344 | ERROR | app_logger | req_id=967a33fd-16a8-4211-84a5-fc77ba56dc06 | user_id=1 | User with email stringst already exists
+2026-01-15 01:06:44,834 | INFO | app_logger | req_id=54dbc3a6-f027-49c5-8f2c-a653a6b1e4d6 | user_id=1 | Creating new users
+2026-01-15 01:06:44,959 | ERROR | app_logger | req_id=54dbc3a6-f027-49c5-8f2c-a653a6b1e4d6 | user_id=1 | User with email stringst already exists
+2026-01-15 01:08:23,869 | INFO | app_logger | req_id=0ac55386-254d-4f7e-a71f-582efe01a6ef | user_id=1 | Creating new users
+2026-01-15 01:08:23,985 | ERROR | app_logger | req_id=0ac55386-254d-4f7e-a71f-582efe01a6ef | user_id=1 | User with email stringst already exists
+2026-01-15 01:13:19,038 | INFO | app_logger | req_id=75aa8e74-3a2b-4c6e-aaa5-e1b55f53548e | user_id=1 | Creating new users
+2026-01-15 01:13:19,159 | ERROR | app_logger | req_id=75aa8e74-3a2b-4c6e-aaa5-e1b55f53548e | user_id=1 | User with email stringst already exists
+2026-01-15 01:13:19,162 | ERROR | app_logger | req_id=75aa8e74-3a2b-4c6e-aaa5-e1b55f53548e | user_id=1 | AppException: User with email stringst already exists | Path: /users/
+Traceback (most recent call last):
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\app\user_module\users\router.py", line 26, in create_user
+    user = _service.create_user(db, payload)
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\app\user_module\users\service.py", line 23, in create_user
+    raise BadRequestException(f"User with email {payload.email} already exists")
+util.app_exception.BadRequestException: User with email stringst already exists
+2026-01-15 01:24:20,403 | ERROR | app_logger | req_id=c618aaf4-7b42-4ee4-b158-26bfaa04f90e | user_id=- | AppException: Role with name 'Super Admin' already exists | Path: /roles/
+Traceback (most recent call last):
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\app\user_module\roles\router.py", line 19, in create_role
+    role = _service.create_role(db, payload)
+  File "C:\Users\asethiya\PycharmProjects\NL-DMS\app\user_module\roles\service.py", line 17, in create_role
+    raise BadRequestException(f"Role with name '{payload.name}' already exists")
+util.app_exceptions.BadRequestException: Role with name 'Super Admin' already exists
