@@ -9,6 +9,7 @@ from .schemas import UserCreate, UserRead, UserUpdate
 from .repository import UserRepository
 from .service import UserService
 
+# New router for user management
 router = APIRouter(prefix="/users", tags=["users"])
 
 _repo = UserRepository()

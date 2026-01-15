@@ -40,3 +40,7 @@ Traceback (most recent call last):
   File "C:\Users\asethiya\PycharmProjects\NL-DMS\app\user_module\users\service.py", line 23, in create_user
     raise BadRequestException(f"User with email {payload.email} already exists")
 util.app_exceptions.BadRequestException: User with email stringst already exists
+2026-01-15 12:24:16,162 | INFO | app_logger | req_id=f80b1b2a-67e0-4cc2-a9d0-5fdd0be43edf | user_id=- | user.get_by_username.started
+2026-01-15 12:24:16,166 | INFO | app_logger | req_id=f80b1b2a-67e0-4cc2-a9d0-5fdd0be43edf | user_id=- | Login attempt for user: akshay
+2026-01-15 12:24:16,279 | INFO | app_logger | req_id=f80b1b2a-67e0-4cc2-a9d0-5fdd0be43edf | user_id=- | Login successful for user: akshay
+2026-01-15 12:24:19,621 | WARNING | app_logger | req_id=f54693eb-5f0d-47d9-9277-c7ba317e45eb | user_id=1 | HTTPException: Insufficient permissions | Path: /users/
