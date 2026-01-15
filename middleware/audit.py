@@ -14,6 +14,8 @@ from util.jwt_util import JWTUtil
 
 class AuthMiddleware:
 
+    # created by / updated by
+    # user id in logs
     @staticmethod
     async def audit_middleware(request: Request, call_next):
         token_ctx = None
